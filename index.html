@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Czech It App v10</title>
+    <title>Czech It App v11</title>
     <!-- Using a bold, quirky font for that neobrutalist feel -->
     <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;700&display=swap" rel="stylesheet">
     <style>
@@ -587,7 +587,7 @@
                         <h1 class="word-header" id="f-word">Word</h1>-->
                         <h1 class="word-header" id="f-palabra">Palabra</h1>
                         <div class="hint brutal" id="f-hint" style="display: none;">Hint here</div>
-                        <button class="brutal-btn btn-flip" onclick="flipCard()">Zobrazit odpověď 👁️</button>
+                        <button class="brutal-btn btn-flip" onclick="flipCard()">otoč se 👁️</button>
                     </div>
 
                     <!-- BACK OF CARD -->
@@ -603,31 +603,31 @@
                 <input type="text" id="dict-search" class="brutal-input" placeholder="Hledejte slovo ..." oninput="renderDictionary()">
                 <div class="filter-group">
                     <select id="dict-grammar" class="brutal-input" onchange="renderDictionary()">
-                        <option value="All">Celá gramatika</option>
-                        <option value="Verb">Slovesa</option>
-                        <option value="Noun">Podstatná jména</option>
-                        <option value="Adjective">Přídavná jména</option>
-                        <option value="Adverb">Příslovce</option>
-                        <option value="Pronoun">Zájmena</option>
-                        <option value="Conjunction">Konjunkce</option>
-                        <option value="Phrase">Fráze</option>
-                        <option value="Number">Čísla</option>
+                        <option value="All">Celá gramatika (Todo)</option>
+                        <option value="Verb">Slovesa (Verbos)</option>
+                        <option value="Noun">Podstatná jména (Sustantivos)</option>
+                        <option value="Adjective">Přídavná jména (Adjetivos)</option>
+                        <option value="Adverb">Příslovce (Adverbios)</option>
+                        <option value="Pronoun">Zájmena (Pronombres)</option>
+                        <option value="Conjunction">Spojky (Conjunciones)</option>
+                        <option value="Phrase">Fráze (Frases)</option>
+                        <option value="Number">Čísla #</option>
                     </select>
                     <select id="dict-topic" class="brutal-input" onchange="renderDictionary()">
-                        <option value="All">Všechna témata</option>
-                        <option value="Basics">Základy</option>
-                        <option value="Food">Jídlo a Pití</option>
-                        <option value="Family">Rodina a Domov</option>
-                        <option value="Work">Práce a Komunikace</option>
-                        <option value="Travel">Cestování a Místa</option>
-                        <option value="Sports">Sport a Hobby</option>
-                        <option value="Time">Čas a Počasí</option>
-                        <option value="Languages">Jazyky a Národnosti</option>
+                        <option value="All">Všechna témata (Todo)</option>
+                        <option value="Basics">📌Základy (esencial)</option>
+                        <option value="Food">🍔Jídlo a 🥤Pití</option>
+                        <option value="Family">👨‍👩‍👧‍👦Rodina a 🏠Domov</option>
+                        <option value="Work">💼Práce a 🗣️Komunikace</option>
+                        <option value="Travel">✈️Cestování a 🏙️Místa</option>
+                        <option value="Sports">🤸Sport a 🎨Hobby</option>
+                        <option value="Time">🕒Čas a 🌦️Počasí</option>
+                        <option value="Languages">🗪Jazyky a 🗺Národnosti</option>
                     </select>
                     <select id="dict-sort" class="brutal-input" onchange="renderDictionary()">
                         <option value="alpha">A-Z</option>
-                        <option value="weakest">Praxi ⚠️</option>
-                        <option value="strongest">Zvládl 🏆</option>
+                        <option value="weakest">Praxi ⚠️(Practica)</option>
+                        <option value="strongest">úspěch 🏆(Logros)</option>
                     </select>
                 </div>
             </div>
@@ -645,12 +645,12 @@
                     <div class="value" id="stat-xp">0</div>
                 </div>
                 <div class="stat-card brutal c-green">
-                    <h3>Aktuální Úroveň 🎢</h3>
+                    <h3>Úroveň 🎢</h3>
                     <div class="value" id="stat-level">1</div>
                     <div class="progress-bar"><div class="progress-fill" id="stat-progress"></div></div>
                 </div>
                 <div class="stat-card brutal c-pink">
-                    <h3>Karty Zkontrolovány 🃏</h3>
+                    <h3>Zkontrolovány 🃏</h3>
                     <div class="value" id="stat-reviewed">0</div>
                 </div>
                 <div class="stat-card brutal c-red">
@@ -774,7 +774,7 @@
             { word: "cibule", emoji: "🧅", hint: "Do guláše patří ___.", example: "Do guláše patří cibule.", grammar: "Noun", gender: "Feminine", topic: "Food", en: "Onion", es: "Cebolla", note: "Base of many Czech dishes." },
             { word: "cibulový", emoji: "🥣", hint: "Mám rád ___ou polévku.", example: "Mám rád cibulovou polévku.", grammar: "Adjective", topic: "Food", en: "Onion (adj)", es: "De cebolla", note: "Changes by gender." },
             { word: "čínský", emoji: "🇨🇳", hint: "Rád jím ___é jídlo.", example: "Rád jím čínské jídlo.", grammar: "Adjective", topic: "Languages", en: "Chinese", es: "Chino", note: "Changes by gender: čínský, čínská, čínské." },
-            { word: "číslo", emoji: "🔢", hint: "Jaké je tvoje telefonní ___?", example: "Jaké je tvoje telefonní číslo?", grammar: "Noun", gender: "Neuter", topic: "Numbers", en: "Number", es: "Número", note: "Used for phones, addresses, and math." },
+            { word: "číslo", emoji: "🔢", hint: "Jaké je tvoje telefonní ___?", example: "Jaké je tvoje telefonní číslo?", grammar: "Noun", gender: "Neuter", topic: "Time", en: "Number", es: "Número", note: "Used for phones, addresses, and math." },
             { word: "číšník", emoji: "🤵‍♂️", hint: "Ten ___ je velmi milý.", example: "Ten číšník je velmi milý.", grammar: "Noun", gender: "Masculine Animate", topic: "Work", en: "Waiter", es: "Camarero", note: "Female form is 'číšnice' or 'servírka'." },
             { word: "číst", emoji: "📖", hint: "Ona ___ noviny.", example: "Ona <b>čte</b> noviny.", grammar: "Verb", topic: "Sports", en: "To read", es: "Leer", conjugations: { ja: "čtu", ty: "čteš", on: "čte", my: "čteme", vy: "čtete", oni: "čtou" }, note: "Related to 'čtení' (reading) and 'čtenář' (reader)." },
             { word: "čistý", emoji: "✨", hint: "Mám ___ pokoj.", example: "Mám čistý pokoj.", grammar: "Adjective", topic: "Family", en: "Clean", es: "Limpio", note: "Opposite is 'špinavý' (dirty)." },
@@ -788,14 +788,14 @@
             { word: "čokoládový", emoji: "🍫", hint: "Koupil jsem ___ dort.", example: "Koupil jsem čokoládový dort.", grammar: "Adjective", topic: "Food", en: "Chocolate (adj)", es: "De chocolate", note: "Very popular flavor in desserts." },
             { word: "cože", emoji: "🤨", hint: "___? Nerozumím.", example: "Cože? Nerozumím.", grammar: "Interjection", topic: "Basics", en: "What?", es: "¿Qué?", note: "Informal, used when you didn't hear or are surprised." },
             { word: "čtení", emoji: "📖", hint: "Rád poslouchám ___.", example: "Rád poslouchám čtení.", grammar: "Noun", gender: "Neuter", topic: "Sports", en: "Reading", es: "Lectura", note: "Verbal noun from 'číst' (to read)." },
-            { word: "čtrnáct", emoji: "1️⃣4️⃣", hint: "Je mi ___ let.", example: "Je mi čtrnáct let.", grammar: "Number", topic: "Numbers", en: "Fourteen", es: "Catorce", note: "Teen numbers end in '-náct'." },
-            { word: "čtrnáctý", emoji: "14.", hint: "Dnes je ___ho.", example: "Dnes je čtrnáctého.", grammar: "Adjective / Ordinal", topic: "Numbers", en: "Fourteenth", es: "Decimocuarto", note: "Used in dates." },
+            { word: "čtrnáct", emoji: "1️⃣4️⃣", hint: "Je mi ___ let.", example: "Je mi čtrnáct let.", grammar: "Number", topic: "Time", en: "Fourteen", es: "Catorce", note: "Teen numbers end in '-náct'." },
+            { word: "čtrnáctý", emoji: "14.", hint: "Dnes je ___ho.", example: "Dnes je čtrnáctého.", grammar: "Adjective / Ordinal", topic: "Time", en: "Fourteenth", es: "Decimocuarto", note: "Used in dates." },
             { word: "čtvereční", emoji: "📏", hint: "Byt má 50 metrů ___ch.", example: "Byt má 50 metrů čtverečních.", grammar: "Adjective", topic: "Math", en: "Square", es: "Cuadrado (metros)", note: "Soft adjective, used for area (metr čtvereční)." },
             { word: "čtvrtek", emoji: "📅", hint: "Ve ___ jdu do kina.", example: "Ve čtvrtek jdu do kina.", grammar: "Noun", gender: "Masculine Inanimate", topic: "Days", en: "Thursday", es: "Jueves", note: "Fourth day of the week (čtvrtý -> čtvrtek)." },
-            { word: "čtvrtý", emoji: "4.", hint: "Bydlím ve ___m patře.", example: "Bydlím ve čtvrtém patře.", grammar: "Adjective / Ordinal", topic: "Numbers", en: "Fourth", es: "Cuarto", note: "Ordinal number for 4." },
-            { word: "čtyři", emoji: "4️⃣", hint: "Mám ___ kamarády.", example: "Mám čtyři kamarády.", grammar: "Number", topic: "Numbers", en: "Four", es: "Cuatro", note: "Nouns after 2, 3, 4 take the plural nominative form." },
-            { word: "Čtyři", emoji: "4️⃣", hint: "Stůl má ___ nohy.", example: "Stůl má <b>čtyři</b> nohy.", grammar: "Number", topic: "Numbers", en: "Four", es: "Cuatro", note: "Takes plural nouns normally (unlike 5 and up)." },
-            { word: "čtyřicet", emoji: "4️⃣0️⃣", hint: "To stojí ___ korun.", example: "To stojí čtyřicet korun.", grammar: "Number", topic: "Numbers", en: "Forty", es: "Cuarenta", note: "Tens end in '-cet' or '-desát'." },
+            { word: "čtvrtý", emoji: "4.", hint: "Bydlím ve ___m patře.", example: "Bydlím ve čtvrtém patře.", grammar: "Adjective / Ordinal", topic: "Time", en: "Fourth", es: "Cuarto", note: "Ordinal number for 4." },
+            { word: "čtyři", emoji: "4️⃣", hint: "Mám ___ kamarády.", example: "Mám čtyři kamarády.", grammar: "Number", topic: "Time", en: "Four", es: "Cuatro", note: "Nouns after 2, 3, 4 take the plural nominative form." },
+            { word: "Čtyři", emoji: "4️⃣", hint: "Stůl má ___ nohy.", example: "Stůl má <b>čtyři</b> nohy.", grammar: "Number", topic: "Time", en: "Four", es: "Cuatro", note: "Takes plural nouns normally (unlike 5 and up)." },
+            { word: "čtyřicet", emoji: "4️⃣0️⃣", hint: "To stojí ___ korun.", example: "To stojí čtyřicet korun.", grammar: "Number", topic: "Time", en: "Forty", es: "Cuarenta", note: "Tens end in '-cet' or '-desát'." },
             { word: "cukr", emoji: "🧂", hint: "Kávu bez ___u, prosím.", example: "Kávu bez cukru, prosím.", grammar: "Noun", gender: "Masculine Inanimate", topic: "Food", en: "Sugar", es: "Azúcar", note: "Czechs love sweet pastries!" },
             { word: "cvičení", emoji: "🏋️", hint: "Dnes máme těžké ___.", example: "Dnes máme těžké cvičení.", grammar: "Noun", gender: "Neuter", topic: "Sports", en: "Exercise", es: "Ejercicio", note: "Can mean physical workout or a school exercise." },
             { word: "cvičit", emoji: "🤸‍♀️", hint: "Musím ___ každý den.", example: "Musím cvičit každý den.", grammar: "Verb", topic: "Sports", en: "To exercise / to practice", es: "Hacer ejercicio", conjugations: { ja:"cvičím", ty:"cvičíš", on:"cvičí", my:"cvičíme", vy:"cvičíte", oni:"cvičí"}, note: "Used for working out or practicing an instrument." },
@@ -816,17 +816,17 @@
             { word: "denně", emoji: "📆", hint: "Cvičím ___.", example: "Cvičím denně.", grammar: "Adverb", topic: "Time", en: "Daily", es: "A diario", note: "Adverbial form of 'den'." },
             { word: "denní", emoji: "☀️", hint: "Máme tu ___ menu.", example: "Máme tu denní menu.", grammar: "Adjective", topic: "Time", en: "Daily (adj)", es: "Diario", note: "Very common in restaurants: 'denní menu'." },
             { word: "deprese", emoji: "🌧️", hint: "Mám z toho ___i.", example: "Mám z toho depresi.", grammar: "Noun", gender: "Feminine", topic: "Basics", en: "Depression", es: "Depresión", note: "Also used casually to mean 'bad mood'." },
-            { word: "desátý", emoji: "10.", hint: "Skončil jsem ___.", example: "Skončil jsem desátý.", grammar: "Adjective / Ordinal", topic: "Numbers", en: "Tenth", es: "Décimo", note: "Ordinal for 10." },
-            { word: "deset", emoji: "🔟", hint: "Mám ___ korun.", example: "Mám <b>deset</b> korun.", grammar: "Number", topic: "Numbers", en: "Ten", es: "Diez", note: "Nouns following 10 are in the genitive plural." },
+            { word: "desátý", emoji: "10.", hint: "Skončil jsem ___.", example: "Skončil jsem desátý.", grammar: "Adjective / Ordinal", topic: "Time", en: "Tenth", es: "Décimo", note: "Ordinal for 10." },
+            { word: "deset", emoji: "🔟", hint: "Mám ___ korun.", example: "Mám <b>deset</b> korun.", grammar: "Number", topic: "Time", en: "Ten", es: "Diez", note: "Nouns following 10 are in the genitive plural." },
             { word: "designový", emoji: "🛋️", hint: "Mají krásný ___ nábytek.", example: "Mají krásný designový nábytek.", grammar: "Adjective", topic: "Work", en: "Designer / Stylish", es: "De diseño", note: "Adopted from English 'design'." },
             { word: "desítka", emoji: "🍺", hint: "Dám si jednu ___u.", example: "Dám si jednu desítku.", grammar: "Noun", gender: "Feminine", topic: "Food", en: "10-degree beer", es: "Cerveza 10°", note: "Colloquial term for a 10° Plato beer." },
             { word: "deštník", emoji: "☔", hint: "Prší, vezmi si ___.", example: "Prší, vezmi si deštník.", grammar: "Noun", gender: "Masculine Inanimate", topic: "Time", en: "Umbrella", es: "Paraguas", note: "Comes from 'déšť' (rain)." },
             { word: "děti", emoji: "🧒", hint: "Naše ___ si hrají.", example: "Naše děti si hrají.", grammar: "Noun", gender: "Feminine", topic: "Family", en: "Children", es: "Niños", note: "Plural of 'dítě'. Note that in plural it is feminine!" },
-            { word: "devadesát", emoji: "9️⃣0️⃣", hint: "Stojí to ___ korun.", example: "Stojí to devadesát korun.", grammar: "Number", topic: "Numbers", en: "Ninety", es: "Noventa", note: "Base word is 'devět'." },
-            { word: "devatenáct", emoji: "1️⃣9️⃣", hint: "Je mu ___ let.", example: "Je mu devatenáct let.", grammar: "Number", topic: "Numbers", en: "Nineteen", es: "Diecinueve", note: "Teen numbers end in '-náct'." },
-            { word: "devatenáctý", emoji: "19.", hint: "Bydlíme v ___m patře.", example: "Bydlíme v devatenáctém patře.", grammar: "Adjective / Ordinal", topic: "Numbers", en: "Nineteenth", es: "Decimonoveno", note: "Ordinal for 19." },
-            { word: "devátý", emoji: "9.", hint: "Je to ___ den.", example: "Je to devátý den.", grammar: "Adjective / Ordinal", topic: "Numbers", en: "Ninth", es: "Noveno", note: "Ordinal for 9." },
-            { word: "devět", emoji: "9️⃣", hint: "Mám ___ jablek.", example: "Mám devět jablek.", grammar: "Number", topic: "Numbers", en: "Nine", es: "Nueve", note: "Requires genitive plural for following nouns." },
+            { word: "devadesát", emoji: "9️⃣0️⃣", hint: "Stojí to ___ korun.", example: "Stojí to devadesát korun.", grammar: "Number", topic: "Time", en: "Ninety", es: "Noventa", note: "Base word is 'devět'." },
+            { word: "devatenáct", emoji: "1️⃣9️⃣", hint: "Je mu ___ let.", example: "Je mu devatenáct let.", grammar: "Number", topic: "Time", en: "Nineteen", es: "Diecinueve", note: "Teen numbers end in '-náct'." },
+            { word: "devatenáctý", emoji: "19.", hint: "Bydlíme v ___m patře.", example: "Bydlíme v devatenáctém patře.", grammar: "Adjective / Ordinal", topic: "Time", en: "Nineteenth", es: "Decimonoveno", note: "Ordinal for 19." },
+            { word: "devátý", emoji: "9.", hint: "Je to ___ den.", example: "Je to devátý den.", grammar: "Adjective / Ordinal", topic: "Time", en: "Ninth", es: "Noveno", note: "Ordinal for 9." },
+            { word: "devět", emoji: "9️⃣", hint: "Mám ___ jablek.", example: "Mám devět jablek.", grammar: "Number", topic: "Time", en: "Nine", es: "Nueve", note: "Requires genitive plural for following nouns." },
             { word: "dezert", emoji: "🍰", hint: "Dáme si nějaký ___?", example: "Dáme si nějaký dezert?", grammar: "Noun", gender: "Masculine Inanimate", topic: "Food", en: "Dessert", es: "Postre", note: "Czechs love 'zákusek' or 'dort' as well." },
             { word: "diář", emoji: "📒", hint: "Napíšu si to do ___e.", example: "Napíšu si to do diáře.", grammar: "Noun", gender: "Masculine Inanimate", topic: "Work", en: "Diary / Planner", es: "Agenda", note: "Used for scheduling, not journaling." },
             { word: "dieta", emoji: "🥗", hint: "Držím ___u.", example: "Držím dietu.", grammar: "Noun", gender: "Feminine", topic: "Food", en: "Diet", es: "Dieta", note: "'Držet dietu' = to be on a diet." },
@@ -860,17 +860,17 @@
             { word: "drahý", emoji: "💸", hint: "Tento telefon je moc ___.", example: "Tento telefon je moc drahý.", grammar: "Adjective", topic: "Travel", en: "Expensive", es: "Caro", note: "Can also be used as a greeting in letters." },
             { word: "drink", emoji: "🍹", hint: "Dáme si ___?", example: "Dáme si <b>drink</b>?", grammar: "Noun", gender: "Masculine Inanimate", topic: "Food", en: "Drink (Alcoholic usually)", es: "Bebida / Copa", note: "Borrowed directly from English, usually refers to a mixed drink or cocktail." },
             { word: "dříve", emoji: "⏪", hint: "Přišel jsem ___.", example: "Přišel jsem dříve.", grammar: "Adverb", topic: "Time", en: "Earlier", es: "Antes / Más temprano", note: "Comparative of 'brzy' (early)." },
-            { word: "druhý", emoji: "2.", hint: "Je to ___ dům vlevo.", example: "Je to druhý dům vlevo.", grammar: "Adjective / Ordinal", topic: "Numbers", en: "Second", es: "Segundo", note: "Can mean ordinal 2nd, or 'the other one'." },
+            { word: "druhý", emoji: "2.", hint: "Je to ___ dům vlevo.", example: "Je to druhý dům vlevo.", grammar: "Adjective / Ordinal", topic: "Time", en: "Second", es: "Segundo", note: "Can mean ordinal 2nd, or 'the other one'." },
             { word: "duben", emoji: "🌧️", hint: "Velikonoce jsou v ___u.", example: "Velikonoce jsou v dubnu.", grammar: "Noun", gender: "Masculine Inanimate", topic: "Time", en: "April", es: "Abril", note: "Named after 'dub' (oak tree)." },
             { word: "důležitý", emoji: "⚠️", hint: "To je ___á zpráva.", example: "To je důležitá zpráva.", grammar: "Adjective", topic: "Basics", en: "Important", es: "Importante", note: "" },
             { word: "dům", emoji: "🏠", hint: "Bydlím v rodinném ___ě.", example: "Bydlím v rodinném domě.", grammar: "Noun", gender: "Masculine Inanimate", topic: "Family", en: "House", es: "Casa", note: "Irregular declension ('dům' -> v 'domě')." },
             { word: "důvod", emoji: "🤔", hint: "Máš k tomu ___?", example: "Máš k tomu důvod?", grammar: "Noun", gender: "Masculine Inanimate", topic: "Basics", en: "Reason", es: "Razón", note: "Often followed by preposition 'pro'." },
-            { word: "dva / dvě", emoji: "2️⃣", hint: "Mám ___ auta.", example: "Mám <b>dvě</b> auta.", grammar: "Number", topic: "Numbers", en: "Two", es: "Dos", note: "Dva (Masculine) / Dvě (Feminine & Neuter)." },
-            { word: "dvacátý", emoji: "20.", hint: "Dnes je ___ho.", example: "Dnes je dvacátého.", grammar: "Adjective / Ordinal", topic: "Numbers", en: "Twentieth", es: "Vigésimo", note: "Used in dates." },
-            { word: "dvacet", emoji: "2️⃣0️⃣", hint: "Je mi ___ let.", example: "Je mi <b>dvacet</b> let.", grammar: "Number", topic: "Numbers", en: "Twenty", es: "Veinte", note: "'Let' is the irregular genitive plural of 'rok' (year)." },
-            { word: "dvanáct", emoji: "1️⃣2️⃣", hint: "Mám ___ korun.", example: "Mám dvanáct korun.", grammar: "Number", topic: "Numbers", en: "Twelve", es: "Doce", note: "" },
+            { word: "dva / dvě", emoji: "2️⃣", hint: "Mám ___ auta.", example: "Mám <b>dvě</b> auta.", grammar: "Number", topic: "Time", en: "Two", es: "Dos", note: "Dva (Masculine) / Dvě (Feminine & Neuter)." },
+            { word: "dvacátý", emoji: "20.", hint: "Dnes je ___ho.", example: "Dnes je dvacátého.", grammar: "Adjective / Ordinal", topic: "Time", en: "Twentieth", es: "Vigésimo", note: "Used in dates." },
+            { word: "dvacet", emoji: "2️⃣0️⃣", hint: "Je mi ___ let.", example: "Je mi <b>dvacet</b> let.", grammar: "Number", topic: "Time", en: "Twenty", es: "Veinte", note: "'Let' is the irregular genitive plural of 'rok' (year)." },
+            { word: "dvanáct", emoji: "1️⃣2️⃣", hint: "Mám ___ korun.", example: "Mám dvanáct korun.", grammar: "Number", topic: "Time", en: "Twelve", es: "Doce", note: "" },
             { word: "dvanáctka", emoji: "🍺", hint: "Dám si jednu ___u.", example: "Dám si jednu dvanáctku.", grammar: "Noun", gender: "Feminine", topic: "Food", en: "12-degree beer", es: "Cerveza 12°", note: "Stronger standard Czech beer." },
-            { word: "dvanáctý", emoji: "12.", hint: "Bydlím ve ___m patře.", example: "Bydlím ve dvanáctém patře.", grammar: "Adjective / Ordinal", topic: "Numbers", en: "Twelfth", es: "Duodécimo", note: "" },
+            { word: "dvanáctý", emoji: "12.", hint: "Bydlím ve ___m patře.", example: "Bydlím ve dvanáctém patře.", grammar: "Adjective / Ordinal", topic: "Time", en: "Twelfth", es: "Duodécimo", note: "" },
             { word: "dveře", emoji: "🚪", hint: "Zavři ___, prosím.", example: "Zavři dveře, prosím.", grammar: "Noun", gender: "Feminine, Plural", topic: "Family", en: "Door", es: "Puerta", note: "Plurale tantum, always plural in Czech." },
             { word: "džus", emoji: "🧃", hint: "Piju pomerančový ___.", example: "Piju pomerančový džus.", grammar: "Noun", gender: "Masculine Inanimate", topic: "Food", en: "Juice", es: "Zumo", note: "Borrowed from English." },
             { word: "elektřina", emoji: "⚡", hint: "Nejde ___.", example: "Nejde elektřina.", grammar: "Noun", gender: "Feminine", topic: "Family", en: "Electricity", es: "Electricidad", note: "'Nejde elektřina' means 'The power is out'." },
@@ -939,11 +939,11 @@
             { word: "jaro", emoji: "🌷", hint: "Miluju ___.", example: "Miluju jaro.", grammar: "Noun", gender: "Neuter", topic: "Time", en: "Spring", es: "Primavera", note: "'Na jaře' means 'in the spring'." },
             { word: "jasný", emoji: "☀️", hint: "To je ___á věc.", example: "To je jasná věc.", grammar: "Adjective", topic: "Basics", en: "Clear / Obvious", es: "Claro", note: "Informally 'Jasně!' means 'Sure! / Of course!'." },
             { word: "jazyk", emoji: "👅", hint: "Studuju cizí ___.", example: "Studuju cizí <b>jazyk</b>.", grammar: "Noun", gender: "Masculine Inanimate", plural: "jazyky", topic: "Work", en: "Language / Tongue", es: "Idioma / Lengua", note: "Can physically refer to the tongue in your mouth." },
-            { word: "Jeden / Jedna / Jedno", emoji: "1️⃣", hint: "Mám jen ___ bratra.", example: "Mám jen <b>jednoho</b> bratra.", grammar: "Number", topic: "Numbers", en: "One", es: "Uno/a", note: "Changes based on the gender of the noun it describes." },
-            { word: "jedenáct", emoji: "1️⃣1️⃣", hint: "Je mi ___ let.", example: "Je mi jedenáct let.", grammar: "Number", topic: "Numbers", en: "Eleven", es: "Once", note: "Followed by the genitive plural (let, korun)." },
+            { word: "Jeden / Jedna / Jedno", emoji: "1️⃣", hint: "Mám jen ___ bratra.", example: "Mám jen <b>jednoho</b> bratra.", grammar: "Number", topic: "Time", en: "One", es: "Uno/a", note: "Changes based on the gender of the noun it describes." },
+            { word: "jedenáct", emoji: "1️⃣1️⃣", hint: "Je mi ___ let.", example: "Je mi jedenáct let.", grammar: "Number", topic: "Time", en: "Eleven", es: "Once", note: "Followed by the genitive plural (let, korun)." },
             { word: "jedenáctka", emoji: "🍺", hint: "Dám si jednu ___u.", example: "Dám si jednu jedenáctku.", grammar: "Noun", gender: "Feminine", topic: "Food", en: "11-degree beer", es: "Cerveza 11°", note: "A very popular strength of beer in Czech pubs." },
-            { word: "jedenáctý", emoji: "11.", hint: "Dnes je ___ho.", example: "Dnes je jedenáctého.", grammar: "Adjective / Ordinal", topic: "Numbers", en: "Eleventh", es: "Undécimo", note: "Used in dates." },
-            { word: "jedna", emoji: "1️⃣", hint: "To je číslo ___.", example: "To je číslo jedna.", grammar: "Number", topic: "Numbers", en: "One (Feminine)", es: "Una", note: "Changes by gender: jeden (M), jedna (F), jedno (N)." },
+            { word: "jedenáctý", emoji: "11.", hint: "Dnes je ___ho.", example: "Dnes je jedenáctého.", grammar: "Adjective / Ordinal", topic: "Time", en: "Eleventh", es: "Undécimo", note: "Used in dates." },
+            { word: "jedna", emoji: "1️⃣", hint: "To je číslo ___.", example: "To je číslo jedna.", grammar: "Number", topic: "Time", en: "One (Feminine)", es: "Una", note: "Changes by gender: jeden (M), jedna (F), jedno (N)." },
             { word: "jednoduchý", emoji: "🧩", hint: "Ten test byl ___.", example: "Ten test byl jednoduchý.", grammar: "Adjective", topic: "Basics", en: "Simple / Easy", es: "Simple / Fácil", note: "Opposite of 'složitý' or 'těžký'." },
             { word: "jednou", emoji: "1️⃣", hint: "Byl jsem tam jen ___.", example: "Byl jsem tam jen jednou.", grammar: "Adverb", topic: "Time", en: "Once", es: "Una vez", note: "Also means 'one day' (in the future or past)." },
             { word: "jeho", emoji: "👨", hint: "To je ___ auto.", example: "To je jeho auto.", grammar: "Pronoun", topic: "Basics", en: "His / Its", es: "Su (de él)", note: "Indeclinable (doesn't change endings)." },
@@ -1181,7 +1181,7 @@
             { word: "nosit", emoji: " 🧥", hint: "___ brýle.", example: "Nosím brýle.", grammar: "Verb", topic: "Work", en: "To wear / carry", es: "Llevar / Portar", conjugations: "nosím, nosíš, nosí, nosíme, nosíte, nosí", note: "Used for wearing clothes/accessories or carrying items regularly." },
             { word: "noviny", emoji: "📰", hint: "Ráno čtu ___.", example: "Ráno čtu noviny.", grammar: "Noun", gender: "Feminine, Plural always", topic: "Work", en: "Newspaper", es: "Periódico", note: "Plurale tantum (always plural)." },
             { word: "nový", emoji: "✨", hint: "Mám ___ auto.", example: "Mám nové auto.", grammar: "Adjective", topic: "Basics", en: "New", es: "Nuevo", note: "Opposite of 'starý'." },
-            { word: "nula", emoji: "0️⃣", hint: "Venku je ___ stupňů.", example: "Venku je nula stupňů.", grammar: "Number", topic: "Numbers", en: "Zero", es: "Cero", note: "Used for numbers and temperatures." },
+            { word: "nula", emoji: "0️⃣", hint: "Venku je ___ stupňů.", example: "Venku je nula stupňů.", grammar: "Number", topic: "Time", en: "Zero", es: "Cero", note: "Used for numbers and temperatures." },
             { word: "o", emoji: "🔄", hint: "Mluvím _ filmu.", example: "Mluvím o filmu.", grammar: "Preposition", topic: "Grammar", en: "About", es: "Sobre / Acerca de", note: "Takes Locative case for topics (o filmu) and Accusative for measurements." },
             { word: "obálka", emoji: "✉️", hint: "Dopis je v ___.", example: "Dopis je v obálce.", grammar: "Noun", gender: "Feminine", topic: "Family", en: "Envelope", es: "Sobre", note: "Used for letters and mailing." },
             { word: "obchod", emoji: "🏪", hint: "Jdu do ___ pro chléb.", example: "Jdu do obchodu pro chléb.", grammar: "Noun", gender: "Masculine Inanimate", topic: "Travel", en: "Shop / Store", es: "Tienda / Comercio", note: "Generic term for any store." },
@@ -1216,11 +1216,11 @@
             { word: "online", emoji: "💻", hint: "Kurz probíhá ___.", example: "Kurz probíhá online.", grammar: "Adverb / Adjective", topic: "Work", en: "Online", es: "En línea", note: "Borrowed word, widely used." },
             { word: "opravdu", emoji: "💯", hint: "Je to ___ pravda?", example: "Je to opravdu pravda?", grammar: "Adverb", topic: "Basics", en: "Really / Truly", es: "De verdad / Realmente", note: "Used to express emphasis or confirm facts." },
             { word: "ošklivý", emoji: "🌧️", hint: "Dnes je ___ počasí.", example: "Dnes je ošklivé počasí.", grammar: "Adjective", topic: "Time", en: "Ugly / Bad (weather)", es: "Feo / Malo", note: "Opposite of 'hezký' or 'krásný'." },
-            { word: "osm", emoji: "8️⃣", hint: "Mám ___ korun.", example: "Mám osm korun.", grammar: "Number", topic: "Numbers", en: "Eight", es: "Ocho", note: "Followed by Genitive plural." },
-            { word: "osmdesát", emoji: "8️⃣0️⃣", hint: "Stojí to ___ korun.", example: "Stojí to osmdesát korun.", grammar: "Number", topic: "Numbers", en: "Eighty", es: "Ochenta", note: "Tens form ending in -desát." },
-            { word: "osmnáct", emoji: "1️⃣8️⃣", hint: "Je mu ___ let.", example: "Je mu osmnáct let.", grammar: "Number", topic: "Numbers", en: "Eighteen", es: "Dieciocho", note: "Teen number ending in -náct." },
-            { word: "osmnáctý", emoji: "18.", hint: "Dnes je ___.", example: "Dnes je osmnáctého.", grammar: "Adjective / Ordinal", topic: "Numbers", en: "Eighteenth", es: "Decimoctavo", note: "Used in calendar dates." },
-            { word: "osmý", emoji: "8.", hint: "To je ___ den.", example: "To je osmý den.", grammar: "Adjective / Ordinal", topic: "Numbers", en: "Eighth", es: "Octavo", note: "Ordinal number for 8." },
+            { word: "osm", emoji: "8️⃣", hint: "Mám ___ korun.", example: "Mám osm korun.", grammar: "Number", topic: "Time", en: "Eight", es: "Ocho", note: "Followed by Genitive plural." },
+            { word: "osmdesát", emoji: "8️⃣0️⃣", hint: "Stojí to ___ korun.", example: "Stojí to osmdesát korun.", grammar: "Number", topic: "Time", en: "Eighty", es: "Ochenta", note: "Tens form ending in -desát." },
+            { word: "osmnáct", emoji: "1️⃣8️⃣", hint: "Je mu ___ let.", example: "Je mu osmnáct let.", grammar: "Number", topic: "Time", en: "Eighteen", es: "Dieciocho", note: "Teen number ending in -náct." },
+            { word: "osmnáctý", emoji: "18.", hint: "Dnes je ___.", example: "Dnes je osmnáctého.", grammar: "Adjective / Ordinal", topic: "Time", en: "Eighteenth", es: "Decimoctavo", note: "Used in calendar dates." },
+            { word: "osmý", emoji: "8.", hint: "To je ___ den.", example: "To je osmý den.", grammar: "Adjective / Ordinal", topic: "Time", en: "Eighth", es: "Octavo", note: "Ordinal number for 8." },
             { word: "ostatní", emoji: "👥", hint: "___ už odešli.", example: "Ostatní už odešli.", grammar: "Adjective / Pronoun", topic: "Basics", en: "The others / Rest", es: "Los demás / Resto", note: "Soft adjective acting as a plural noun." },
             { word: "otázka", emoji: "❓", hint: "Mám na tebe ___.", example: "Mám na tebe otázku.", grammar: "Noun", gender: "Feminine", topic: "Work", en: "Question", es: "Pregunta", note: "Regular feminine noun." },
             { word: "Otec / Táta", emoji: "👨‍🍼", hint: "Můj ___ pracuje v bance.", example: "Můj <b>táta</b> pracuje v bance.", grammar: "Noun", gender: "Masculine Animate", topic: "Family", en: "Father / Dad", es: "Padre / Papá", note: "Táta is conversational, otec is more formal." },
@@ -1229,7 +1229,7 @@
             { word: "otevřít", emoji: "🔑", hint: "Můžeš ___ dveře?", example: "Můžeš otevřít dveře?", grammar: "Verb", topic: "Work", en: "To open (once)", es: "Abrir", conjugations: "otevřu, otevřeš, otevře, otevřeme, otevřete, otevřou", note: "Perfective verb. Imperfective is 'otevírat'." },
             { word: "ovoce", emoji: "🍎", hint: "Rád jím čerstvé ___.", example: "Rád jím čerstvé ovoce.", grammar: "Noun", gender: "Neuter", topic: "Food", en: "Fruit", es: "Fruta", note: "Treated as a singular neuter noun in Czech (unlike plural in English)." },
             { word: "ovocný", emoji: "🍓", hint: "Dám si ___ čaj.", example: "Dám si ovocný čaj.", grammar: "Adjective", topic: "Food", en: "Fruit (adj)", es: "De fruta", note: "Used for teas, yogurts, or dumplings." },
-            { word: "padesát", emoji: "5️⃣0️⃣", hint: "Stojí to ___ korun.", example: "Stojí to padesát korun.", grammar: "Number", topic: "Numbers", en: "Fifty", es: "Cincuenta", note: "Tens form." },
+            { word: "padesát", emoji: "5️⃣0️⃣", hint: "Stojí to ___ korun.", example: "Stojí to padesát korun.", grammar: "Number", topic: "Time", en: "Fifty", es: "Cincuenta", note: "Tens form." },
             { word: "pak", emoji: "⏳", hint: "Nejprve budu pracovat, ___ půjdu ven.", example: "Nejprve budu pracovat, pak půjdu ven.", grammar: "Adverb", topic: "Time", en: "Then / Afterwards", es: "Luego / Entonces", note: "Very common transition word." },
             { word: "Pan / Pán", emoji: "🎩", hint: "To je ___ Novák.", example: "To je <b>pan</b> Novák.", grammar: "Noun", gender: "Masculine Animate", topic: "Work", en: "Mr. / Gentleman", es: "Señor", note: "'Pan' is used with a name. 'Pán' is used alone (a gentleman)." },
             { word: "Paní", emoji: "👒", hint: "To je ___ Nováková.", example: "To je <b>paní</b> Nováková.", grammar: "Noun", gender: "Feminine", topic: "Work", en: "Mrs. / Lady", es: "Señora", note: "Can mean Mrs. or just 'lady'." },
@@ -1240,16 +1240,16 @@
             { word: "párty", emoji: "🥳", hint: "V sobotu jdeme na ___.", example: "V sobotu jdeme na párty.", grammar: "Noun", gender: "Feminine", topic: "Sports", en: "Party", es: "Fiesta", note: "Borrowed word, slightly informal." },
             { word: "pas", emoji: "🛂", hint: "Musím mít platný ___.", example: "Musím mít platný pas.", grammar: "Noun", gender: "Masculine Inanimate", topic: "Travel", en: "Passport", es: "Pasaporte", note: "Required for international travel outside Schengen." },
             { word: "pátek", emoji: "📅", hint: "Zítra je ___, konečně víkend!", example: "Zítra je pátek, konečně víkend!", grammar: "Noun", gender: "Masculine Inanimate", topic: "Days", en: "Friday", es: "Viernes", note: "The best day of the week for workers." },
-            { word: "patnáct", emoji: "1️⃣5️⃣", hint: "Je mi ___ let.", example: "Je mi patnáct let.", grammar: "Number", topic: "Numbers", en: "Fifteen", es: "Quince", note: "Teen number ending in -náct." },
-            { word: "patnáctý", emoji: "15.", hint: "Dnes je ___.", example: "Dnes je patnáctého.", grammar: "Adjective / Ordinal", topic: "Numbers", en: "Fifteenth", es: "Quinto décimo", note: "Used in dates." },
+            { word: "patnáct", emoji: "1️⃣5️⃣", hint: "Je mi ___ let.", example: "Je mi patnáct let.", grammar: "Number", topic: "Time", en: "Fifteen", es: "Quince", note: "Teen number ending in -náct." },
+            { word: "patnáctý", emoji: "15.", hint: "Dnes je ___.", example: "Dnes je patnáctého.", grammar: "Adjective / Ordinal", topic: "Time", en: "Fifteenth", es: "Quinto décimo", note: "Used in dates." },
             { word: "patro", emoji: "🏢", hint: "Bydlím ve třetím ___.", example: "Bydlím ve třetím patře.", grammar: "Noun", gender: "Neuter", topic: "Family", en: "Floor / Storey", es: "Piso / Planta", note: "Takes Locative case when stating location (v patře)." },
-            { word: "pátý", emoji: "5.", hint: "To je ___ den.", example: "To je pátý den.", grammar: "Adjective / Ordinal", topic: "Numbers", en: "Fifth", es: "Quinto", note: "Ordinal number for 5." },
+            { word: "pátý", emoji: "5.", hint: "To je ___ den.", example: "To je pátý den.", grammar: "Adjective / Ordinal", topic: "Time", en: "Fifth", es: "Quinto", note: "Ordinal number for 5." },
             { word: "pečený", emoji: "🍗", hint: "Mám rád ___ kuře.", example: "Mám rád pečené kuře.", grammar: "Adjective", topic: "Food", en: "Baked / Roasted", es: "Asado / Horneado", note: "Very common cooking style in Czechia." },
             { word: "peníze", emoji: "💵", hint: "Nemám žádné ___.", example: "Nemám žádné <b>peníze</b>.", grammar: "Noun", gender: "Masculine Inanimate", plural: "peníze", topic: "Basics", en: "Money", es: "Dinero", note: "The Czech currency is the Koruna (CZK), not the Euro. Plural only!" },
             { word: "perlivý", emoji: "🧴", hint: "Dám si ___ vodu.", example: "Dám si perlivou vodu.", grammar: "Adjective", topic: "Food", en: "Sparkling / Carbonated", es: "Con gas", note: "Opposite of 'neperlivá' (still water)." },
             { word: "pes", emoji: "🐕", hint: "Máme doma ___.", example: "Máme doma psa.", grammar: "Noun", gender: "Masculine Animate", topic: "Family", en: "Dog", es: "Perro", note: "Animate noun, accusative case changes to 'psa'." },
             { word: "pěšky", emoji: "🚶‍♂️", hint: "Do školy chodím ___.", example: "Do školy chodím pěšky.", grammar: "Adverb", topic: "Travel", en: "On foot", es: "A pie", note: "Common way to say you walked somewhere." },
-            { word: "pět", emoji: "5️⃣", hint: "Mám ___ korun.", example: "Mám <b>pět</b> korun.", grammar: "Number", topic: "Numbers", en: "Five", es: "Cinco", note: "Numbers 5 and up require the genitive plural for nouns." },
+            { word: "pět", emoji: "5️⃣", hint: "Mám ___ korun.", example: "Mám <b>pět</b> korun.", grammar: "Number", topic: "Time", en: "Five", es: "Cinco", note: "Numbers 5 and up require the genitive plural for nouns." },
             { word: "pikantní", emoji: "🌶️", hint: "Toto jídlo je moc ___.", example: "Toto jídlo je moc pikantní.", grammar: "Adjective", topic: "Food", en: "Spicy / Piquant", es: "Picante", note: "Soft adjective." },
             { word: "pít", emoji: "🧃", hint: "Chci se na___, chci ___ vodu.", example: "Chci <b>pít</b> vodu.", grammar: "Verb", topic: "Food", en: "To drink", es: "Beber", conjugations: { ja: "piju", ty: "piješ", on: "pije", my: "pijeme", vy: "pijete", oni: "pijou" }, note: "Imperfective verb." },
             { word: "pití", emoji: "🥤", hint: "Co si dáš k ___?", example: "Co si dáš k pití?", grammar: "Noun", gender: "Neuter", topic: "Food", en: "Drink / Drinking", es: "Bebida", note: "Verbal noun used generally for beverages." },
@@ -1349,7 +1349,7 @@
             { word: "prst", emoji: "💍", hint: "Mám ___ na prstu.", example: "Mám prsten na prstu.", grammar: "Noun", gender: "Masculine Inanimate", topic: "Basics", en: "Finger / Toe", es: "Dedo", note: "Can mean a finger on the hand or toe on the foot." },
             { word: "průjem", emoji: "🚽", hint: "Jsem nemocný, mám ___.", example: "Jsem nemocný, mám průjem.", grammar: "Noun", gender: "Masculine Inanimate", topic: "Basics", en: "Diarrhea", es: "Diarrea", note: "Common medical symptom term." },
             { word: "průvodčí", emoji: "🎫", hint: "Ukázal jsem lístek ___.", example: "Ukázal jsem lístek průvodčímu.", grammar: "Noun", topic: "Work", en: "Conductor (train)", es: "Revisor / Interventor", note: "Checks tickets on Czech trains." },
-            { word: "první", emoji: "1.", hint: "To je můj ___ den v práci.", example: "To je můj první den v práci.", grammar: "Adjective / Ordinal", topic: "Numbers", en: "First", es: "Primero", note: "Ordinal number 1." },
+            { word: "první", emoji: "1.", hint: "To je můj ___ den v práci.", example: "To je můj první den v práci.", grammar: "Adjective / Ordinal", topic: "Time", en: "First", es: "Primero", note: "Ordinal number 1." },
             { word: "prý", emoji: "🗣️", hint: "___ bude zítra pršet.", example: "Prý bude zítra pršet.", grammar: "Particle", topic: "Basics", en: "They say / Supposedly", es: "Dicen que / Supuestamente", note: "Used to relay secondhand information or rumors." },
             { word: "pryč", emoji: "🏃‍♂️", hint: "Chci jít ___.", example: "Chci jít pryč.", grammar: "Adverb", topic: "Travel", en: "Away", es: "Fuera / Se fue", note: "Indicates moving away from a location." },
             { word: "PS", emoji: "📮", hint: "Napiš __ na obálku.", example: "Napiš PS na obálku.", grammar: "Noun", gender: "Neuter", topic: "Family", en: "Postcode (PSČ)", es: "Código postal", note: "Short for Poštovní směrovací číslo." },
@@ -1400,19 +1400,19 @@
             { word: "samozřejmě", emoji: "👍", hint: "___, pomůžu ti.", example: "Samozřejmě, pomůžu ti.", grammar: "Adverb", topic: "Basics", en: "Of course", es: "Por supuesto / Claro que sí", note: "Very common polite confirmation." },
             { word: "šaty", emoji: "👗", hint: "Ona má krásné ___.", example: "Ona má krásné šaty.", grammar: "Noun", gender: "Feminine, Plural always", topic: "Family", en: "Dress / Clothes", es: "Vestido", note: "Plurale tantum (always plural)." },
             { word: "schod", emoji: "𓊍", hint: "Pozor na ___.", example: "Pozor na schody.", grammar: "Noun", gender: "Masculine Inanimate", topic: "Family", en: "Stair / Step", es: "Escalón", note: "Usually used in plural 'schody' (stairs)." },
-            { word: "šedesát", emoji: "6️⃣0️⃣", hint: "___ minut je hodina.", example: "Šedesát minut je hodina.", grammar: "Number", topic: "Numbers", en: "Sixty", es: "Sesenta", note: "Tens form." },
+            { word: "šedesát", emoji: "6️⃣0️⃣", hint: "___ minut je hodina.", example: "Šedesát minut je hodina.", grammar: "Number", topic: "Time", en: "Sixty", es: "Sesenta", note: "Tens form." },
             { word: "sedět", emoji: "🪑", hint: "___ na židli.", example: "Sedím na židli.", grammar: "Verb", topic: "Work", en: "To sit", es: "Estar sentado", conjugations: "sedím, sedíš, sedí, sedíme, sedíte, sedí", note: "Imperfective positional verb." },
-            { word: "sedm", emoji: "7️⃣", hint: "Týden má ___ dní.", example: "Týden má <b>sedm</b> dní.", grammar: "Number", topic: "Numbers", en: "Seven", es: "Siete", note: "Considered a lucky number in many cultures, including Czech." },
-            { word: "sedmdesát", emoji: "7️⃣0️⃣", hint: "___ korun.", example: "Sedmdesát korun.", grammar: "Number", topic: "Numbers", en: "Seventy", es: "Setenta", note: "Tens form." },
-            { word: "sedmnáct", emoji: "1️⃣7️⃣", hint: "___ let.", example: "Sedmnáct let.", grammar: "Number", topic: "Numbers", en: "Seventeen", es: "Diecisiete", note: "Teen number." },
-            { word: "sedmnáctý", emoji: "17.", hint: "___ dne.", example: "Sedmnáctého dne.", grammar: "Adjective / Ordinal", topic: "Numbers", en: "Seventeenth", es: "Decimoséptimo", note: "Ordinal number for 17." },
-            { word: "sedmý", emoji: "7.", hint: "___ den v týdnu.", example: "Sedmý den v týdnu.", grammar: "Adjective / Ordinal", topic: "Numbers", en: "Seventh", es: "Séptimo", note: "Ordinal number for 7." },
+            { word: "sedm", emoji: "7️⃣", hint: "Týden má ___ dní.", example: "Týden má <b>sedm</b> dní.", grammar: "Number", topic: "Time", en: "Seven", es: "Siete", note: "Considered a lucky number in many cultures, including Czech." },
+            { word: "sedmdesát", emoji: "7️⃣0️⃣", hint: "___ korun.", example: "Sedmdesát korun.", grammar: "Number", topic: "Time", en: "Seventy", es: "Setenta", note: "Tens form." },
+            { word: "sedmnáct", emoji: "1️⃣7️⃣", hint: "___ let.", example: "Sedmnáct let.", grammar: "Number", topic: "Time", en: "Seventeen", es: "Diecisiete", note: "Teen number." },
+            { word: "sedmnáctý", emoji: "17.", hint: "___ dne.", example: "Sedmnáctého dne.", grammar: "Adjective / Ordinal", topic: "Time", en: "Seventeenth", es: "Decimoséptimo", note: "Ordinal number for 17." },
+            { word: "sedmý", emoji: "7.", hint: "___ den v týdnu.", example: "Sedmý den v týdnu.", grammar: "Adjective / Ordinal", topic: "Time", en: "Seventh", es: "Séptimo", note: "Ordinal number for 7." },
             { word: "sem", emoji: "📍", hint: "Pojď ___!", example: "Pojď sem!", grammar: "Adverb", topic: "Travel", en: "Here (direction)", es: "Aquí / Hacia acá", note: "Indicates motion toward the speaker." },
-            { word: "šest", emoji: "6️⃣", hint: "Mám ___ knih.", example: "Mám šest knih.", grammar: "Number", topic: "Numbers", en: "Six", es: "Seis", note: "Followed by Genitive plural." },
-            { word: "šestnáct", emoji: "1️⃣6️⃣", hint: "___ let.", example: "Šestnáct let.", grammar: "Number", topic: "Numbers", en: "Sixteen", es: "Dieciséis", note: "Teen number." },
-            { word: "šestnáctý", emoji: "16.", hint: "___ dne.", example: "Šestnáctého dne.", grammar: "Adjective / Ordinal", topic: "Numbers", en: "Sixteenth", es: "Decimosexto", note: "Ordinal number for 16." },
+            { word: "šest", emoji: "6️⃣", hint: "Mám ___ knih.", example: "Mám šest knih.", grammar: "Number", topic: "Time", en: "Six", es: "Seis", note: "Followed by Genitive plural." },
+            { word: "šestnáct", emoji: "1️⃣6️⃣", hint: "___ let.", example: "Šestnáct let.", grammar: "Number", topic: "Time", en: "Sixteen", es: "Dieciséis", note: "Teen number." },
+            { word: "šestnáctý", emoji: "16.", hint: "___ dne.", example: "Šestnáctého dne.", grammar: "Adjective / Ordinal", topic: "Time", en: "Sixteenth", es: "Decimosexto", note: "Ordinal number for 16." },
             { word: "sestra", emoji: "👧", hint: "Moje ___ studuje.", example: "Moje <b>sestra</b> studuje.", grammar: "Noun", gender: "Feminine", plural: "sestry", topic: "Family", en: "Sister", es: "Hermana", note: "Colloquial term often used is 'ségra'." },
-            { word: "šestý", emoji: "6.", hint: "___ měsíc je červen.", example: "Šestý měsíc je červen.", grammar: "Adjective / Ordinal", topic: "Numbers", en: "Sixth", es: "Sexto", note: "Ordinal number for 6." },
+            { word: "šestý", emoji: "6.", hint: "___ měsíc je červen.", example: "Šestý měsíc je červen.", grammar: "Adjective / Ordinal", topic: "Time", en: "Sixth", es: "Sexto", note: "Ordinal number for 6." },
             { word: "show", emoji: "🌟", hint: "Byla to skvělá ___.", example: "Byla to skvělá show.", grammar: "Noun", gender: "Feminine", topic: "Sports", en: "Show", es: "Espectáculo / Show", note: "Borrowed word, slightly informal." },
             { word: "silnice", emoji: "🛣️", hint: "Na ___ je hodně aut.", example: "Na silnici je hodně aut.", grammar: "Noun", gender: "Feminine", topic: "Travel", en: "Road / Highway", es: "Carretera", note: "Regular feminine noun." },
             { word: "škoda", emoji: "🤷‍♀️", hint:"To je ___, že jsi mi to neřekl dřív.", example: "To je velká škoda.", grammar: "Noun", gender: "Feminine", topic: "Basics", en: "Pame / Shame / Damage", es: "Lástima / Pena", note: "'To je škoda!' = What a pity!" },
@@ -1467,7 +1467,7 @@
             { word: "stejný", emoji: "🔄", hint: "Máme ___ tričko.", example: "Máme stejné tričko.", grammar: "Adjective", topic: "Basics", en: "Same", es: "Mismo / Igual", note: "Hard adjective." },
             { word: "štěstí", emoji: "🍀", hint: "Přeji ti hodně ___!", example: "Přeji ti hodně štěstí!", grammar: "Noun", gender: "Neuter", topic: "Family", en: "Luck / Happiness", es: "Suerte / Felicidad", note: "Neuter noun ending in -í." },
             { word: "štíhlý", emoji: "🧍", hint: "Ona je ___.", example: "Ona je štíhlá.", grammar: "Adjective", topic: "Appearance", en: "Slim / Slender", es: "Delgado / Esbelto", note: "Hard adjective." },
-            { word: "sto", emoji: "💯", hint: "___ korun.", example: "Sto korun.", grammar: "Number", topic: "Numbers", en: "Hundred", es: "Cien", note: "Base number for hundreds." },
+            { word: "sto", emoji: "💯", hint: "___ korun.", example: "Sto korun.", grammar: "Number", topic: "Time", en: "Hundred", es: "Cien", note: "Base number for hundreds." },
             { word: "století", emoji: "🏛️", hint: "Žijeme v jednadvacátém ___.", example: "Žijeme v jednadvacátém století.", grammar: "Noun", gender: "Neuter", topic: "Time", en: "Century", es: "Siglo", note: "Neuter noun ending in -í." },
             { word: "strach", emoji: "😨", hint: "Mám ___ ze psem.", example: "Mám strach ze psem.", grammar: "Noun", gender: "Masculine Inanimate", topic: "Family", en: "Fear", es: "Miedo", note: "'Mám strach' = I am afraid." },
             { word: "strana", emoji: "📄", hint: "Otevřete knihu na ___ pět.", example: "Otevřete knihu na straně pět.", grammar: "Noun", gender: "Feminine", topic: "Work", en: "Page / Side", es: "Página / Lado", note: "Can mean a book page or a physical direction/side." },
@@ -1530,22 +1530,22 @@
             { word: "text", emoji: "📄", hint: "Přečti si tento ___.", example: "Přečti si tento text.", grammar: "Noun", gender: "Masculine Inanimate", topic: "Work", en: "Text", es: "Texto", note: "Regular inanimate masculine noun." },
             { word: "těžký", emoji: "🏋️", hint: "Tento úkol je moc ___.", example: "Tento úkol je moc těžký.", grammar: "Adjective", topic: "Basics", en: "Heavy / Difficult", es: "Pesado / Difícil", note: "Has two meanings: physical weight and mental difficulty." },
             { word: "ticho", emoji: "🤫", hint: "Prosím vás o ___.", example: "Prosím vás o ticho.", grammar: "Noun", gender: "Neuter / Interjection", topic: "Family", en: "Silence / Quiet", es: "Silencio", note: "Can mean silence as a noun or act as a call for quiet." },
-            { word: "tisíc", emoji: "1️⃣0️⃣0️⃣0️⃣", hint: "Stojí to ___ korun.", example: "Stojí to tisíc korun.", grammar: "Number", topic: "Numbers", en: "Thousand", es: "Mil", note: "Base number for thousands." },
+            { word: "tisíc", emoji: "1️⃣0️⃣0️⃣0️⃣", hint: "Stojí to ___ korun.", example: "Stojí to tisíc korun.", grammar: "Number", topic: "Time", en: "Thousand", es: "Mil", note: "Base number for thousands." },
             { word: "tlustý", emoji: "🟠", hint: "To je ___ kniha.", example: "To je tlustá kniha.", grammar: "Adjective", topic: "Basics", en: "Thick / Fat", es: "Gordo / Grueso", note: "Used for books, objects, or people." },
             { word: "toaleta", emoji: "🚽", hint: "Kde je ___?", example: "Kde je toaleta?", grammar: "Noun", gender: "Feminine", topic: "Family", en: "Toilet / Restroom", es: "Aseos / Baño", note: "Synonym of 'záchod' or 'WC'." },
             { word: "tolik", emoji: "🔢", hint: "Proč máš ___ práce?", example: "Proč máš tolik práce?", grammar: "Adverb", topic: "Time", en: "So much / So many", es: "Tanto", note: "Followed by the Genitive case." },
             { word: "tradiční", emoji: "🏺", hint: "To je ___ české jídlo.", example: "To je tradiční české jídlo.", grammar: "Adjective", topic: "Basics", en: "Traditional", es: "Tradicional", note: "Soft adjective." },
             { word: "tramvaj", emoji: "🚋", hint: "Do centra jedu ___.", example: "Do centra jedu tramvají.", grammar: "Noun", gender: "Feminine", topic: "Travel", en: "Tram / Streetcar", es: "Tranvía", note: "Prague has one of the densest tram networks in Europe." },
             { word: "třeba", emoji: "💡", hint: "Můžeš mi pomoci, ___ zítra.", example: "Můžeš mi pomoci, třeba zítra.", grammar: "Adverb", topic: "Basics", en: "For example / Need", es: "Por ejemplo / Necesario", note: "Can mean 'for example' or 'it is necessary' (je třeba)." },
-            { word: "třetí", emoji: "3.", hint: "Bydlím ve ___ patře.", example: "Bydlím ve třetím patře.", grammar: "Adjective / Ordinal", topic: "Numbers", en: "Third", es: "Tercero", note: "Ordinal number for 3." },
+            { word: "třetí", emoji: "3.", hint: "Bydlím ve ___ patře.", example: "Bydlím ve třetím patře.", grammar: "Adjective / Ordinal", topic: "Time", en: "Third", es: "Tercero", note: "Ordinal number for 3." },
             { word: "trh", emoji: "🏷️", hint: "Kupuji zeleninu na ___.", example: "Kupuji zeleninu na trhu.", grammar: "Noun", gender: "Masculine Inanimate", topic: "Travel", en: "Market / Marketplace", es: "Mercado", note: "Farmers markets (farmářské trhy) are very popular." },
-            { word: "tři", emoji: "3️⃣", hint: "Vidím ___ lidi.", example: "Vidím <b>tři</b> lidi.", grammar: "Number", topic: "Numbers", en: "Three", es: "Tres", note: "Takes plural nouns normally (unlike 5 and up)." },
-            { word: "třicátý", emoji: "30.", hint: "___ den v měsíci.", example: "Třicátý den v měsíci.", grammar: "Adjective / Ordinal", topic: "Numbers", en: "Thirtieth", es: " Trigésimo", note: "Ordinal number for 30." },
-            { word: "třicet", emoji: "3️⃣0️⃣", hint: "Je mi ___ let.", example: "Je mi třicet let.", grammar: "Number", topic: "Numbers", en: "Thirty", es: "Treinta", note: "Tens form." },
+            { word: "tři", emoji: "3️⃣", hint: "Vidím ___ lidi.", example: "Vidím <b>tři</b> lidi.", grammar: "Number", topic: "Time", en: "Three", es: "Tres", note: "Takes plural nouns normally (unlike 5 and up)." },
+            { word: "třicátý", emoji: "30.", hint: "___ den v měsíci.", example: "Třicátý den v měsíci.", grammar: "Adjective / Ordinal", topic: "Time", en: "Thirtieth", es: " Trigésimo", note: "Ordinal number for 30." },
+            { word: "třicet", emoji: "3️⃣0️⃣", hint: "Je mi ___ let.", example: "Je mi třicet let.", grammar: "Number", topic: "Time", en: "Thirty", es: "Treinta", note: "Tens form." },
             { word: "tričko", emoji: "👕", hint: "Mám na sobě nové ___.", example: "Mám na sobě nové tričko.", grammar: "Noun", gender: "Neuter", topic: "Family", en: "T-shirt", es: "Camiseta", note: "Diminutive form used for standard t-shirts." },
             { word: "třída", emoji: "🏫", hint: "Naše ___ je velká.", example: "Naše třída je velká.", grammar: "Noun", gender: "Feminine", topic: "Work", en: "Class / Classroom / Avenue", es: "Clase / Aula / Avenida", note: "Can mean a school class, classroom, or a wide city street (e.g., Václavská třída)." },
-            { word: "třináct", emoji: "1️⃣3️⃣", hint: "___ let.", example: "Třináct let.", grammar: "Number", topic: "Numbers", en: "Thirteen", es: "Trece", note: "Teen number." },
-            { word: "třináctý", emoji: "13.", hint: "___ dne.", example: "Třináctého dne.", grammar: "Adjective / Ordinal", topic: "Numbers", en: "Thirteenth", es: "Decimotercero", note: "Ordinal number for 13." },
+            { word: "třináct", emoji: "1️⃣3️⃣", hint: "___ let.", example: "Třináct let.", grammar: "Number", topic: "Time", en: "Thirteen", es: "Trece", note: "Teen number." },
+            { word: "třináctý", emoji: "13.", hint: "___ dne.", example: "Třináctého dne.", grammar: "Adjective / Ordinal", topic: "Time", en: "Thirteenth", es: "Decimotercero", note: "Ordinal number for 13." },
             { word: "trochu", emoji: "📉", hint: "Mluvím ___ česky.", example: "Mluvím <b>trochu</b> česky.", grammar: "Adverb", topic: "Time", en: "A little", es: "Un poco", note: "Often reduced to 'trošku' in conversational Czech." },
             { word: "trvat", emoji: "⏳", hint: "Jak dlouho to bude trvat?", example: "Jak dlouho to bude trvat?", grammar: "Verb", topic: "Time", en: "To last / take (time)", es: "Durar / Tardar", conjugations: "trvá, trvají", note: "Usually used in 3rd person singular/plural." },
             { word: "tu", emoji: "📍", hint: "Jsem __.", example: "Jsem tu.", grammar: "Adverb", topic: "Travel", en: "Here", es: "Aquí", note: "Synonym of 'tady'." },
@@ -2018,7 +2018,7 @@
                     <button class="brutal-btn btn-train" onclick="handleSRS('again')">Znovu 🧠</button>
                     <button class="brutal-btn btn-ok" onclick="handleSRS('good')">Dobrý 👍</button>
                     <button class="brutal-btn btn-correct" onclick="handleSRS('easy')">Snadný ⚡</button></div><br>
-                    <button class="brutal brutal-btn " onclick="unflipCard()">Převrátit zpět ⬅️</button>
+                    <button class="brutal brutal-btn " onclick="unflipCard()">Návrat ⬅️</button>
                 `;
             }
 
@@ -2173,6 +2173,13 @@
                 return matchesSearch && matchesGrammar && matchesTopic;
             });
             // 2. Sort
+            if (sortMode === 'strongest') {
+                filtered = filtered.filter(item => {
+                    const stats = appState.wordStats[item.word];
+                    return stats && stats.seen > 0;
+                });
+            }
+
             filtered.sort((a, b) => {
                 if (sortMode === 'alpha') return a.word.localeCompare(b.word);
                 
@@ -2201,7 +2208,7 @@
 
             filtered.forEach(item => {
                 const stats = appState.wordStats[item.word];
-                let masteryHTML = `<span class="mastery-badge mastery-none">Not seen</span>`;
+                let masteryHTML = `<span class="mastery-badge mastery-none">neviděno</span>`;
                 
                 if (stats && stats.seen > 0) {
                     const pct = Math.round((stats.correct / stats.seen) * 100);
@@ -2209,7 +2216,7 @@
                     if (pct >= 80) badgeClass = 'mastery-good';
                     else if (pct >= 50) badgeClass = 'mastery-ok';
                     
-                    masteryHTML = `<span class="mastery-badge ${badgeClass}">${pct}% Mastery</span>`;
+                    masteryHTML = `<span class="mastery-badge ${badgeClass}">${pct}% Master</span>`;
                 }
 
                 const el = document.createElement('div');
@@ -2223,7 +2230,7 @@
                     </div>
                     <div style="display:flex; flex-direction:column; align-items:flex-end; gap:5px;">
                         ${masteryHTML}
-                        <span style="font-size:0.8rem; color:#888;">Tap to open</span>
+                        <span style="font-size:0.8rem; color:#888;">⛶</span>
                     </div>
                 `;
                 container.appendChild(el);
